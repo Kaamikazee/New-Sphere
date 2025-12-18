@@ -55,7 +55,6 @@ export const SignInCardContent = () => {
         toast.success("You are successfully logged in");
         router.push("/onboarding");
       }
-
     } catch (err) {
       let errMsg = "Something Went Wrong";
 
@@ -72,7 +71,11 @@ export const SignInCardContent = () => {
 
   return (
     <Form {...form}>
-      <ProviderSignInBtns signInCard onLoading={setIsLoading} disabled={isLoading}/>
+      <ProviderSignInBtns
+        signInCard
+        onLoading={setIsLoading}
+        disabled={isLoading}
+      />
       <Separator className="mt-4 mb-3 rounded-full" />
       <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
         <div className="space-y-3">

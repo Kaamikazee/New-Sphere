@@ -1,7 +1,7 @@
 // pages/api/socket-token.js
 import jwt from "jsonwebtoken";
 import { getServerSession } from "next-auth/next";
-import { authOptions } from "./auth/[...nextauth]"; // adjust path to your auth file
+import { authOptions } from "@/lib/auth";
 
 export default async function handler(req, res) {
   const session = await getServerSession(req, res, authOptions);
